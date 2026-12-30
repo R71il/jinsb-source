@@ -1,0 +1,17 @@
+{
+ "name": "My Tweaks",
+ "description": "StatusTint and more.",
+ "packages": [
+  {
+   "id": "com.you.statustint",
+   "name": "StatusTint",
+   "version": "1.0",
+   "author": "You",
+   "description": "Tints SpringBoard's status bar a colour you choose.",
+   "section": "Status bar",
+   "file": "packages/com.you.statustint-1.0.json",
+   "sha256": "043631db7c83e8828ef291f438347ec5eba56e5dc01b7b6ce7ea8c0f546fb19d"
+  }
+ ],
+ "icon": "icon.png"
+}
